@@ -1,0 +1,52 @@
+q1:
+import 'dart:io';
+void main() {
+  stdout.write("Hello ");
+  stdout.write("World!");
+}
+//نستخدم stdout.write() لطباعه النصوص على نفس السطر 
+
+q2:
+void main() {
+1//witch (value) {
+//case true:
+//    print("value is true");
+//    break;
+//default:
+//    print("value is false");
+  }
+}
+2//if (value ) {
+//print"value is true");
+// else {
+//  print("value is fulse");
+}
+q3:
+void main() {
+    print ("enter a number1");
+    int number1 = int.parse(stdin.readLineSync());
+    print ("enter a number2");
+    int number2 = int.parse(stdin.readLineSync());
+
+  int sum = number1 + number2;
+  int sub = number1 - number2;
+  int mul = number1 * number2;
+  int div = number1 ~/ number2;
+  print ("sum,sub,mul,div");
+  print ("enter sum");
+ int sum = int.parse(stdin.readLineSync());||
+  print ("enter sub");
+  int sub = int.parse(stdin.readLineSync());||
+  print ("enter mul");
+    int mul = int.parse(stdin.readLineSync());||
+  print ("enter div");
+  int div = int.parse(stdin.readLineSync());
+  if (enter sum) {
+    print ("sum is $sum");
+  } else if (enter sub) {
+    print ("sub is $sub");
+  } else if (enter mul) {
+    print ("mul is $mul");
+  } else if (enter div) {
+    print ("div is $div");
+  }

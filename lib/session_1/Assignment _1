@@ -11,12 +11,12 @@ void main (){
 //q2:
 void main (){
     //num1=10,num2=15,num3=20
-    print ("enter the number");
+    print ("enter the number1");
     int number1 = int.parse(stdin.readLineSync());
-    print ("enter the number");
-    int number2 = int.parse(stdin.readlinesync());
-    print ("enter the number");
-    int number3 = int.parse(stdin.readlinesync());
+    print ("enter the number2");
+    int number2 = int.parse(stdin.readLineSync());
+    print ("enter the number3");
+    int number3 = int.parse(stdin.readLineSync());
     if (number1 > number2 && number1 > number3){
         print ("number1 is the max");
     } else if (number2 > number1 && number2 > number3){
