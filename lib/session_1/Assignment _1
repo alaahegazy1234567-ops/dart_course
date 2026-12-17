@@ -1,0 +1,139 @@
+//q1:
+void main (){
+ print ("enter the number");
+ int number = int.parse(stdin.readLineSync());
+ if (number % 2 == 0){
+    PRINT ("Yes");
+ } else {
+    PRINT ("No");
+ }
+}
+//q2:
+void main (){
+    //num1=10,num2=15,num3=20
+    print ("enter the number");
+    int number1 = int.parse(stdin.readLineSync());
+    print ("enter the number");
+    int number2 = int.parse(stdin.readlinesync());
+    print ("enter the number");
+    int number3 = int.parse(stdin.readlinesync());
+    if (number1 > number2 && number1 > number3){
+        print ("number1 is the max");
+    } else if (number2 > number1 && number2 > number3){
+        print ("number2 is the max");
+    } else {
+        print ("number3 is the max");
+    }
+    if (number1 < number2 && number1 < number3){
+        print ("number1 is the min");
+    } else if (number2 < number1 && number2 < number3){
+        print ("number2 is the min");
+    } else {
+        print ("number3 is the min");
+    }
+    if (number1 < number2 && number1 > number3){
+        print ("number1 is the middle");
+    } else if (number2 < number1 && number2 > number3){
+        print ("number2 is the middle");
+    } else {
+        print ("number3 is the middle");
+    }
+}
+//q3:
+void main (){
+    print ("enter the number of year"); 
+    int year = int.parse(stdin.readLineSync());
+    if (year % 4 == 0){
+        print ("$year is a leap year");
+    } else if (year % 400 == 0){
+        print ("$year is a leap year"); 
+    } else {
+        print ("$year is not a leap year");
+    }
+}
+q4:
+void main (){
+    print ("enter your age");
+    int age = int.parse(stdin.readLineSync());
+    if (age >= 21){
+        print ("You are can vote");
+    } else {
+        print ("You are canot vote"); 
+    }
+}
+q5:void main(){
+    print ("enter a letter");
+    String alphapet = stdin.readLineSync();
+    if (alphapet == "a" || alphapet == "e" || alphapet == "i" || alphapet == "o" || alphapet == "u"){
+        print ("$alphapet is a vowel");
+    } else {
+        print ("$alphapet is a consonant");
+    }
+}
+6q:
+void main (){
+    int number1 = 5;
+    int number2 = 10;
+    int number3 = 15;
+    int max = (number1 > number2 && number1 > number3) ? number1 : (number2 > number1 && number2 > number3) ? number2 : number3;
+    print ("The max number is: $max");
+    int min = (number1 < number2 && number1 < number3) ? number1 : (number2 < number1 && number2 < number3) ? number2 : number3;
+    print ("The min number is: $min");
+}
+q7:
+void main (){
+    //int x=3;
+    //int y=2;
+    //int z=x++;
+    //int w=++y;
+    //int z=4
+    //int w=3
+} 
+q8:
+void main (){
+    print ("enter the grade");
+    String grade = stdin.readLineSync();
+    switch (grade) {
+      case "A":
+        print ("Excellent");
+        break;
+      case "B":
+        print ("Outstanding");
+        break;
+      case "C":
+        print ("Good");
+        break;
+      case "D":
+        print ("Can Do Better");
+        break;
+      case "F":
+        print ("Failed");
+        break;
+      default:
+        print ("Invalid grade");
+    }
+}
+q9:
+void main (){
+    print ("enter the radius and length of
+a cylinder");
+    int radius = int.parse(stdin.readLineSync());
+    int length = int.parse(stdin.readLineSync());
+    int pi = 3.14;
+    int the area =radius*radius*pi;
+    print ("The area of the cylinder is: $the area ");
+    int the volume = the area * length;
+    print ("The volume of the cylinder is: $the volume ");
+}
+q10:
+void main (){
+    print ("enter the integer");
+    int integer = int.parse(stdin.readLineSync());
+    if (integer > 0){
+        print ("$integer is positive");
+    } else if (integer < 0){
+        print ("$integer is negative");
+    } else {
+        print ("$integer is zero");
+    }
+}

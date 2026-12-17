@@ -1,0 +1,32 @@
+q1:
+void main (){
+    print ("enter n");
+    int n = int.parse(stdin.readLineSync());
+    int sum = 0;
+    for (int n = 0; n <= n; n++){
+      sum = sum + n;
+    }
+    print (the sum of natural numbers is $sum);
+} 
+q2:
+void main (){
+print ("enter n ");
+int n = int.parse(stdin.readLineSync());
+for (int i = 1; i <= 10; i++){
+  print ($n * $i = ${n * i});
+}
+}
+q3:
+void main (){
+  print ("enter n");
+  int n = int.parse(stdin.readLineSync());
+  int sum = 0;
+  for (int i = 1; i <= n; i++){
+    if (i % 2 == 1){
+      sum = sum + i;
+      print ($i);
+    }
+  }
+
+  print (the sum of odd numbers is $sum);
+}
